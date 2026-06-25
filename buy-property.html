@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Buy Property | Ali Property & Builders</title>
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+:root{
+    --navy:#0D2340;
+    --gold:#D4A73D;
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f7f8fb;
+    overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1800&q=80');
+    background-size:cover;
+    background-position:center;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.65);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    color:white;
+    max-width:900px;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:4.5rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:50px;
+    margin:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-gold{
+    background:var(--gold);
+    color:white;
+}
+
+.btn-green{
+    background:#25D366;
+    color:white;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* SECTION */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.coming{
+    padding:120px 0;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.title h2{
+    color:var(--navy);
+    font-size:3rem;
+}
+
+.title p{
+    color:#666;
+    margin-top:15px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    font-size:50px;
+    color:var(--gold);
+    margin-bottom:20px;
+}
+
+.card h3{
+    color:var(--navy);
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#666;
+}
+
+/* CONTACT BAR */
+
+.contact-strip{
+    background:var(--navy);
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.contact-strip h2{
+    margin-bottom:15px;
+    font-size:2.5rem;
+}
+
+.contact-strip p{
+    margin-bottom:25px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#081321;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* WHATSAPP FLOAT */
+
+.whatsapp{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    background:#25D366;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    color:white;
+    font-size:30px;
+    z-index:999;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2.8rem;
+}
+
+.title h2{
+    font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>Buy Property</h1>
+
+<p>
+Discover premium residential and commercial opportunities with Ali Property & Builders.
+</p>
+
+<a href="index.html" class="btn btn-gold">
+<i class="fa-solid fa-arrow-left"></i>
+Back To Home
+</a>
+
+<a href="https://wa.me/923361300871" class="btn btn-green" target="_blank">
+<i class="fa-brands fa-whatsapp"></i>
+WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<section class="coming">
+
+<div class="container">
+
+<div class="title">
+
+<h2>Properties Coming Soon</h2>
+
+<p>
+We are preparing our latest property listings. Stay connected for upcoming residential, commercial and investment opportunities.
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+<i class="fa-solid fa-house"></i>
+<h3>Residential Properties</h3>
+<p>Modern homes and family residences will be listed soon.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-building"></i>
+<h3>Commercial Properties</h3>
+<p>Shops, offices and commercial investments coming soon.</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-chart-line"></i>
+<h3>Investment Opportunities</h3>
+<p>High-potential real estate investments will be available shortly.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact-strip">
+
+<h2>Need Immediate Assistance?</h2>
+
+<p>
+Contact Ali Property & Builders today.
+</p>
+
+<a href="tel:+923361300871" class="btn btn-gold">
+<i class="fa-solid fa-phone"></i>
+Call Now
+</a>
+
+<a href="https://wa.me/923361300871" class="btn btn-green" target="_blank">
+<i class="fa-brands fa-whatsapp"></i>
+WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Ali Property & Builders | Multan
+</p>
+
+<p>
+alipropertymultan@gmail.com
+</p>
+
+</footer>
+
+<a href="https://wa.me/923361300871" class="whatsapp" target="_blank">
+<i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script>
+
+window.addEventListener("scroll",()=>{
+
+document.querySelectorAll(".card").forEach(card=>{
+
+const position = card.getBoundingClientRect().top;
+
+if(position < window.innerHeight-100){
+
+card.style.opacity="1";
+card.style.transform="translateY(0px)";
+
+}
+
+});
+
+});
+
+document.querySelectorAll(".card").forEach(card=>{
+
+card.style.opacity="0";
+card.style.transform="translateY(50px)";
+card.style.transition=".8s";
+
+});
+
+</script>
+
+</body>
+</html>
